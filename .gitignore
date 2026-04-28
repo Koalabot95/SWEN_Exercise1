@@ -1,0 +1,6 @@
+.vs/
+node_modules/
+*.exe
+*.pdb
+bin/
+obj/
