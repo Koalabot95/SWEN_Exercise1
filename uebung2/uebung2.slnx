@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="uebung2/uebung2.esproj">
+    <Build />
+    <Deploy />
+  </Project>
+</Solution>

@@ -4,7 +4,7 @@ Folgende Tools wurden zur Erstellung dieses Projekts verwendet:
 - TypeScript Compiler (tsc)
 
 Folgende Schritte wurden zur Erstellung dieses Projekts verwendet:
-- Projektdatei (`UI_Design_Exercise.esproj`) erstellen.
+- Projektdatei (`uebung1.esproj`) erstellen.
 - Erstellen Sie `launch.json`, um das Debuggen zu aktivieren.
 - NPM-Pakete installieren und `tsconfig.json` erstellen: `npm init && npm i --save-dev eslint typescript @types/node && npx tsc --init --sourceMap true`.
 - Erstellen Sie `app.ts`.
