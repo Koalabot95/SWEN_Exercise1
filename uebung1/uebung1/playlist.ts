@@ -1,4 +1,6 @@
-// 1. Define the Data Models
+// 1. Data Model (interface more readable, type more flexibel (supports tuples & mapped types))
+//Tuples -> Array with fixed length and types for each position
+//Mapped Types -> creates new types while iterating over existing types & transforms them
 interface Track {
     id: number;
     title: string;
@@ -14,8 +16,8 @@ const myPlaylist: Track[] = [
     { id: 4, title: "Heliaktion", artist: "Poebel MC", durationInSeconds: 168, genre: "Deutsch Rap" },
 ];
 
-// 2. Pure Functions
-// Selects tracks by genre
+// 2. Pure Functions - Functions that return always the same with the same input. They produce no changes on other variables.
+// Selects tracks by genre - filter creates a new list
 const getTracksByGenre = (tracks: Track[], genre: Track['genre']): Track[] => {
     return tracks.filter(track => track.genre === genre);
 };
@@ -28,11 +30,10 @@ const getPlaylistDurationSummary = (tracks: Track[]): string => {
     return `Total Playtime: ${minutes}m ${seconds}s`;
 };
 
-// Example calls
 
 // Example 1: Filtering for Deutsch Rap
-const electronicTracks = getTracksByGenre(myPlaylist, 'Deutsch Rap');
-console.log("Deutsch Rap Tracks:", electronicTracks);
+const germanRapTracks = getTracksByGenre(myPlaylist, 'Deutsch Rap');
+console.log("Deutsch Rap Tracks:", germanRapTracks);
 
 // Example 2: Getting the total duration summary
 const summary = getPlaylistDurationSummary(myPlaylist);
